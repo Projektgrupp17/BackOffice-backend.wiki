@@ -3,7 +3,7 @@ Welcome to the BackOffice-end wiki!
 Here you will find a list of pages to visit trying to show the process of the project:
 
 1.  **Vision** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/Vision)
-2. **Architecture** (see page)
+2. **Architecture** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/Architecture)
 3. **Testing** (see page)
 4. **CI/CD** (see page)
 
