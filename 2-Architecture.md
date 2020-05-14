@@ -11,4 +11,5 @@ The architecture of this program is designed with the spring mcv in mind, with i
 ![Sequence-diagram](https://user-images.githubusercontent.com/43177566/79139193-26ff3200-7db6-11ea-8d1f-a9798d8ced97.png)
 
 ### Structure
-![Back office backend](https://user-images.githubusercontent.com/43177566/80353429-a2acb480-8875-11ea-89f3-3241182200fd.png)
+![Back office backend (1)](https://user-images.githubusercontent.com/43177566/81935620-35c54880-95f1-11ea-9927-f9bb0fe2ac7b.png)
+
