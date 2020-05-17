@@ -17,3 +17,4 @@ The Backoffice Back-end API documentation is divided into several sections.
 2. **Architecture** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture)
 3. **Testing** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/3-Testing)
 4. **CI/CD** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/4-CI-CD)
+5. **Project Links** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/5-Project-links)
