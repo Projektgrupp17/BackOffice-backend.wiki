@@ -9,7 +9,7 @@ The Backoffice Back-end API provides the front-end with the ability to:
 * **Retrieve a list of current applicable interests.**
 
 ## Documentation
-To get started see [installation](https://github.com/Projektgrupp17/BackOffice-backend/wiki/Home/_edit#installation).
+To get started see [installation](https://github.com/Projektgrupp17/BackOffice-backend/wiki/6-Installation).
  
 The Backoffice Back-end API documentation is divided into several sections.
 
