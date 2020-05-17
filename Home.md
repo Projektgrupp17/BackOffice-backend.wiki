@@ -1,1 +1,17 @@
-Welcome to the BackOffice-backend wiki!
+## Introduction
+The Backoffice back-end API component is the solution to a monolithic design by providing a application that provides information management and manipulation for the Backoffice application. By splitting the application into a front-end and back-end component. We allow the back-end to only process information or manipulate information without showing the process to the user of the application. 
+The Backoffice Back-end API provides the front-end with the ability to:
+* **Add an order or delete an order.**
+* **Add a video or delete a video from the current order.**
+* **Retrieve order history from the database.**
+* **Retrieve a list of current applicable interests.**
+
+## Documentation
+To get started see [installation](https://github.com/Projektgrupp17/BackOffice-backend/wiki/Home/_edit#installation).
+ 
+The Backoffice Back-end API documentation is divided into several sections.
+
+1.  **Vision** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/1-Vision)
+2. **Architecture** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture)
+3. **Testing** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/3-Testing)
+4. **CI/CD** see [page](https://github.com/Projektgrupp17/BackOffice-end/wiki/4-CI-CD)
