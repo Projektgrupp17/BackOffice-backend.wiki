@@ -26,3 +26,8 @@ Exceptions that are implemented into the program are placed in this folder. The 
 * **NoVideoException** `400 Bad Request`
 * **WrongAuthLevelException** `401 Unauthorized`
 * **WrongJsonFormatException** `400 Bad Request`
+
+## Security
+
+This folder contains all the security implementation of the program. Current security implementations is the JWT decoder class.
+* **JWTDecoder.java** Uses the key to decode the authorization token ("Auth-Token") provided in all API header calls. If they are not correct, the user will not be able to access the requested page.
