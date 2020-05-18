@@ -7,7 +7,7 @@ Since the application servers as a REST api the controller will server as both t
 The architecture document is divided into the following sections:
 * [Structure](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#structure)
 * [DTO](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#dto)
-* Exceptions (Not yet implemented)
+* [Exceptions](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#exceptions)
 * Security (Not yet implemented)
 
 ## Structure
