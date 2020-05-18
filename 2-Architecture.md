@@ -17,4 +17,12 @@ The architecture document is divided into the following sections:
 All listed "Data Transer Object" you see in the architecture is enhanced here. The structure of the program dictates that all DTO written should be places in this folder.
 ![DTO _ Security _ Exceptions](https://user-images.githubusercontent.com/43177566/82202693-9a8ae680-9902-11ea-8bea-93f2a2ccdc49.png)
 
+## Exceptions
 
+Exceptions that are implemented into the program are placed in this folder. The following exceptions are implemented and with them, their provided <em> http error code </em> will be shown aswell. If error code is not provided, they are part of the lower abstraction of the program.
+
+* **NoOrderIdFoundException** No error code provided
+* **NoUserFoundException** No error code provided
+* **NoVideoException** `400 Bad Request`
+* **WrongAuthLevelException** `401 Unauthorized`
+* **WrongJsonFormatException** `400 Bad Request`
