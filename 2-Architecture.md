@@ -14,7 +14,7 @@ The architecture document is divided into the following sections:
 ![Back office backend (2)](https://user-images.githubusercontent.com/43177566/81942585-973de500-95fa-11ea-8feb-623dd5ddf0cf.png)
 
 ## DTO
-All listed DTO you see in the architecture is enhanced here!
+All listed "Data Transer Object" you see in the architecture is enhanced here. The structure of the program dictates that all DTO written should be places in this folder.
 ![DTO _ Security _ Exceptions](https://user-images.githubusercontent.com/43177566/82202693-9a8ae680-9902-11ea-8bea-93f2a2ccdc49.png)
 
 
