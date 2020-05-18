@@ -58,5 +58,5 @@ Responds:
 
 **GET** No param
 Responds
-* Status **200** if a history is found and returns a list of orders.
-* Status **404** if no user is found
+* Status **200** with a list of interests with structure `{id,string}`
+* Status **404** if no interests are found
