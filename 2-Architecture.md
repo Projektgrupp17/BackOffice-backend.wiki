@@ -4,7 +4,7 @@ The architecture of this program is designed with the spring mcv in mind, with i
 Since the application servers as a REST api the controller will server as both the view and controller. Thus allowing all mapping to the api pass to the controllers and information is sent through them. 
 
 ### Architecture-document
-The architecture document is divided into the following sections(which is also the same structure as the folders):
+The architecture document is divided into the following sections(**follows folder structure**):
 * [Structure](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#structure)
 * [DTO](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#dto)
 * [Exceptions](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#exceptions)
