@@ -1,8 +1,7 @@
 # Architecture page
-This page will provide with the architecture of the program.
-
 ## Info
-The architecture of this program is designed with the spring mcv in mind, with increased "layer-model" for the db-handler.
+The architecture of this program is designed with the spring mcv in mind, with increased "layer-model" for the db-handler or as seen here _Repository_.
+Since the application servers as a REST api the controller will server as both the view and controller. Thus allowing all mapping to the api pass to the controllers and information is sent through them. 
 
 ### Structure
 ![Back office backend (2)](https://user-images.githubusercontent.com/43177566/81942585-973de500-95fa-11ea-8feb-623dd5ddf0cf.png)
