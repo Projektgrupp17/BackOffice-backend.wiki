@@ -8,7 +8,7 @@ The architecture document is divided into the following sections(**follows folde
 * [Structure](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#structure)
 * [DTO](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#dto)
 * [Exceptions](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#exceptions)
-* Security (Not yet implemented)
+* [Security](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#security)
 
 ## Structure
 ![Back office backend (2)](https://user-images.githubusercontent.com/43177566/81942585-973de500-95fa-11ea-8feb-623dd5ddf0cf.png)
