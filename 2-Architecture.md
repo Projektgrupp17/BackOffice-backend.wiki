@@ -3,10 +3,10 @@
 The architecture of this program is designed with the spring mcv in mind, with increased "layer-model" for the db-handler or as seen here _Repository_.
 Since the application servers as a REST api the controller will server as both the view and controller. Thus allowing all mapping to the api pass to the controllers and information is sent through them. 
 
-### Structure
+## Structure
 ![Back office backend (2)](https://user-images.githubusercontent.com/43177566/81942585-973de500-95fa-11ea-8feb-623dd5ddf0cf.png)
 
-### DTO
+## DTO
 
 All listed DTO you see in the architecture is enhanced here!
 ![DTO _ Security _ Exceptions](https://user-images.githubusercontent.com/43177566/82202693-9a8ae680-9902-11ea-8bea-93f2a2ccdc49.png)
