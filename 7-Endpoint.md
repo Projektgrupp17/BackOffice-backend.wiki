@@ -31,7 +31,9 @@ Header:
 
 ##  **/advert/delete**
 
-**GET** parameter id that deletes the video, example is:
+**Method:** GET
+
+example:
 `https://backendbackoffice.herokuapp.com/advert/delete?id=<videoId>`
 
 **Input:**
@@ -51,7 +53,7 @@ Header:
  * Status **500** if error is internal server error.
 
  ##  **/order/add** 
-**POST** a json object in body
+**Method:** POST
 
 **Input:**
 
@@ -81,7 +83,9 @@ Header:
 
 ## **/order/history**
 
-**GET** parameter id that gets hisotry, example:
+**Method:** GET
+
+example:
 `https://backendbackoffice.herokuapp.com/order/history?username=<email>`
 
 **Input:**
@@ -102,7 +106,7 @@ Header:
 
 ##  **/order/intrests**
 
-**GET** No param needed
+**Method:** GET
 
 **Input:** `None`
 
