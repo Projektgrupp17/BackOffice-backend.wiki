@@ -1,20 +1,38 @@
 # Vision page
 
-This page will give you information in regards to what the backoffice api will do:
+The Backoffice back-end API is created to handle all manipulation of data that is given to the application and also the data that is found on the database. Thus in order to fully understand what the API required functions is, we look at the Use Case model provided below. This Use case model and the functionality is built with the MoSCoW- model in mind.
 
-##Use Case model
+## Use-case model
+![User-case model (5)](https://user-images.githubusercontent.com/43177566/82307809-2c592900-99c1-11ea-9aa0-8a13ccdd54a5.png)
 
-### Use-case model
-![User-case model (3)](https://user-images.githubusercontent.com/43177566/81935800-7d4bd480-95f1-11ea-9635-aaefee85d097.png)
+## Functionality
+The API **must** then have the functionality to:
+* **User service**
+* **Make order**
+* **Get order history**
+* **Maneuver a navigation bar**
 
+The API **should** have the functionality to:
+* **Display amount of times a video is played**
+* **Display an order receipt**
 
-## requirement
-The api must after completion be able to handle the following commands:
-* Be able to give user history
-* Be able to add and delete advertisment
-* Be able to add and delete order
-* Be able to retrive interests
+The API **could** have the functionality to:
+* **Show if the video is played live**
 
-## Vision
-The vision of the api is to have a working backend application that will serve as a part of the <em> Back office service </em> that will provide a client with the ability to buy a spot on an advertisment local. This will work in cohesion with the front end of the application thus creating a program that allows for the requirements to be met. 
-The requirement have been designed with the MoSCoW- model in mind.
+The API **won't** have the functionality to:
+* **Handle login**
+* **Handle signup**
+***
+### Non-functional
+The non-functional part of the API provides the user with functions that are not services but still is provided by the API. These non-functional parts that the API will provide include:
+
+* **Flexibility:** Since the program is designed with the MVC-model in mind. Object oriented design patterns are implemented which then allows a programmer to make a change to the code without breaking the entire program. This since the strive for good encapsulation and low coupling provides for less dependencies from other classes. 
+
+* **Security:** The program runs with the aid of the JSON Web Token thus only allows user with a correctly signed JWT access to the API.
+
+* **Testable:** The program uses automatic testing upon pushing up new code, see [testing](https://docs.google.com/document/d/1FtRuqg_7VCAw57lYfLqUP67S1uBhEAjB/edit) 
+
+* **interoperability:** Since the API uses the REST API standard, communication between different systems are reliable.
+
+* **Correctness:** The program is made to fulfill the requirements given to it by the Use Case Model and have shown to work for all the UC for must and should functionalities.
+ 
