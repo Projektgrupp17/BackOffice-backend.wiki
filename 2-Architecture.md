@@ -6,12 +6,15 @@ Since the application servers as a REST api the controller will server as both t
 ### Architecture-document
 The architecture document is divided into the following sections(**follows folder structure**):
 * [Structure](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#structure)
+* [MVC-Package description]()
 * [DTO](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#dto)
 * [Exceptions](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#exceptions)
 * [Security](https://github.com/Projektgrupp17/BackOffice-backend/wiki/2-Architecture#security)
 
 ## Structure
 ![Back office backend (2)](https://user-images.githubusercontent.com/43177566/81942585-973de500-95fa-11ea-8feb-623dd5ddf0cf.png)
+
+## MVC-Package description
 
 ## DTO
 All listed "Data Transer Object" you see in the architecture is enhanced here. The structure of the program dictates that all DTO written should be places in this folder.
