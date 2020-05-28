@@ -19,4 +19,4 @@ The Backoffice Back-end API documentation is divided into several sections.
 4. **Project Links** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/5-Project-links)
 5. **Installation** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/6-Installation)
 6. **Endpoint** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/7-Endpoint)
-7. **Areas of issues and known improvement** see[page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/7-Areas-of-improvement-and-known-issues)
+7. **Areas of issues and known improvement** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/7-Areas-of-improvement-and-known-issues)
