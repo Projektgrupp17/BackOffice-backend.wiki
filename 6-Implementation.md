@@ -6,7 +6,6 @@ This page does not bring up information about the different packages of the prog
 The code follow the Java code conventions set by Oracle in 1999 [document](https://www.oracle.com/java/technologies/javase/codeconventions-introduction.html).
 
 The naming conventions follows the following convention as provided by this [document](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
-They follow:
 
 | Identifier Type | Examples                   |
 |-----------------|----------------------------|
