@@ -17,6 +17,13 @@ The naming conventions follows the following convention as provided by this [doc
 
 This API is also designed according to the REST - design thus should not alter from it!
 
+
+##Dependencies
+This program implement a maven projectto the program with the aid of spring-boot framework. Thus looking at the dependencies and adding new dependencies can be done by checking the `pom.xml` file. There you can add dependencies inside the `<dependencies>...</dependencies>` xml structure. This will then allow spring to download the program needed for the new feture.
+
+##Security
+Since this API uses the JSON web token to verify connection to the API it is important that new fetures that should allow manipulation or information gathering of sensetive data should be protected by `jwtDecode(authorization)` so that no caller without the correct key can gain access to the API.
+
 ## CI / CD
 This API implement the GitHub action to implement a DevOps environment by using the Continuous Integration action of testing the newly pushed code before allowing the code to be deployed to the Heruko environment that implements the CD part! It sees when the GitHub action is done and the builds the application on Heruko and deploys it to be accessible. 
 This can be illustrated here:
