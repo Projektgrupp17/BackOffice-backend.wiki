@@ -18,10 +18,10 @@ The naming conventions follows the following convention as provided by this [doc
 This API is also designed according to the REST - design thus should not alter from it!
 
 
-##Dependencies
+## Dependencies
 This program implement a maven projectto the program with the aid of spring-boot framework. Thus looking at the dependencies and adding new dependencies can be done by checking the `pom.xml` file. There you can add dependencies inside the `<dependencies>...</dependencies>` xml structure. This will then allow spring to download the program needed for the new feture.
 
-##Security
+## Security
 Since this API uses the JSON web token to verify connection to the API it is important that new fetures that should allow manipulation or information gathering of sensetive data should be protected by `jwtDecode(authorization)` so that no caller without the correct key can gain access to the API.
 
 ## CI / CD
