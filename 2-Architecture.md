@@ -1,6 +1,6 @@
 # Architecture page
 ## Info
-The architecture of this program is designed with the spring MCV-architecture in mind, with increased "layer-model" for the db-handler or as seen here _Repository_.
+The architecture of this program is designed with the spring MCV-architecture in mind, with increased "layer-model" for the db-handler or as seen here _Repository_.Thus following the MVC standard is important if new implementation is made to the API.
 Since the application servers as a REST API the controller will server as both the view and controller. Thus allowing all mapping to the API pass to the controllers and information is sent through them. 
 
 ### Architecture-document
