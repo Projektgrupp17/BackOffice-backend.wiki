@@ -21,4 +21,4 @@ The Backoffice Back-end API documentation is divided into several sections.
 6. **Implementation** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/6-Implementation)
 7. **Endpoint** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/7-Endpoint)
 8. **Areas of issues and known improvement** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/7-Areas-of-improvement-and-known-issues)
-9. **Ethics and sustainability** see [page]()
+9. **Ethics and Sustainability** see [page](https://github.com/Projektgrupp17/BackOffice-backend/wiki/9-Ethics-and-Sustainability)
